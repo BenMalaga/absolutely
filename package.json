@@ -1,0 +1,43 @@
+{
+  "name": "@benmalaga/absolutely",
+  "version": "0.1.0",
+  "description": "Spotify Wrapped for your AI coding agent. Reads your local Claude Code transcripts, counts the funny stuff (em-dashes, groveling, 'the tests pass'), and prints a shareable card. Local and read-only.",
+  "type": "module",
+  "bin": {
+    "absolutely": "bin/absolutely.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "wrapped",
+    "cli",
+    "ai",
+    "agent",
+    "stats",
+    "transcripts",
+    "developer-tools",
+    "humor",
+    "analytics",
+    "privacy-first",
+    "local"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BenMalaga/absolutely.git"
+  },
+  "homepage": "https://github.com/BenMalaga/absolutely#readme",
+  "bugs": {
+    "url": "https://github.com/BenMalaga/absolutely/issues"
+  },
+  "author": "Ben Malaga",
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+*.log
+*.svg
+*.tgz
+.DS_Store
+demo-sessions/
+node_modules/
